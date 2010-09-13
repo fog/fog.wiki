@@ -1,8 +1,6 @@
 First off, high five for coming to visit this page.  You are my new hero.
 
-Now then, some of the what makes it tick and why.
-For simplicity let's pretend you want to implement a new service, from scratch.
-I will walk through the requisite pieces and important things to keep in mind as you go.
+Now then, some of the what makes it tick and why. For simplicity let's pretend you want to implement a new service, from scratch. I will walk through the requisite pieces and important things to keep in mind as you go.
 
 h2. The Service
 
@@ -49,12 +47,7 @@ h3. Highlights:
 
 h2. Requests
 
-The next thing to bite off are the requests.
-fog is all about making cloud services easier to use and move between, but requests are not where this happens.
-Requests should map closely to the actual api requests (you should be able to directly reference the api docs and vice versa).
-In particular, try to keep the output of any data parsing as close to the actual format as possible.
-This makes implementation and maintenance much easier and provides a solid foundation for models to build nice things on top of.
-I generally end up working on stuff to get/list details first and then filling in create/destroy pairs and other requests.
+The next thing to bite off are the requests. fog is all about making cloud services easier to use and move between, but requests are not where this happens. Requests should map closely to the actual api requests (you should be able to directly reference the api docs and vice versa). In particular, try to keep the output of any data parsing as close to the actual format as possible. This makes implementation and maintenance much easier and provides a solid foundation for models to build nice things on top of. I generally end up working on stuff to get/list details first and then filling in create/destroy pairs and other requests.
 You start with something like this:
 
 <pre>
@@ -88,9 +81,7 @@ h3. Highlights:
 
 h2. Tests
 
-Now would be a good time to write some tests to make sure what you have written works (and will continue to).
-I've tried a couple variations on testing in the past, but have settled on consolidated lifetime testing.
-These vary enough that its hard to give a single simple example, but you can see many examples in tests/aws/requests/ec2.
+Now would be a good time to write some tests to make sure what you have written works (and will continue to). I've tried a couple variations on testing in the past, but have settled on consolidated lifetime testing. These vary enough that its hard to give a single simple example, but you can see many examples in tests/aws/requests/ec2.
 
 h3. Highlights:
 * Reuse the same objects and take them through their whole life cycle (this is much faster, and most of the time if one portion fails the others would anyway).
@@ -99,15 +90,9 @@ h3. Highlights:
 
 h2. Models
 
-You could also skip to the mocks here if you wanted, but I usually find the more time I spend working with the service the easier it is to build mocks.
-The models are the real pay dirt, you have slogged through low level requests that map to the provider api and now you want a nice interface.
-This is where models and collections come in.
-Collections provide access to lists of data on the provider and for creating new objects.
-Models represent the individual objects.
+You could also skip to the mocks here if you wanted, but I usually find the more time I spend working with the service the easier it is to build mocks. The models are the real pay dirt, you have slogged through low level requests that map to the provider api and now you want a nice interface. This is where models and collections come in. Collections provide access to lists of data on the provider and for creating new objects. Models represent the individual objects.
 
-If you know which object you'd like to represent you should start with the collection.
-When naming, please refer to the names that have been chosen for other services.
-I haven't standardized all nouns yet, but a few are already shared (Flavor, Image, Server)
+If you know which object you'd like to represent you should start with the collection. When naming, please refer to the names that have been chosen for other services. I haven't standardized all nouns yet, but a few are already shared (Flavor, Image, Server)
 An example servers collection:
 
 <pre>
@@ -206,9 +191,7 @@ h3. Highlights
 
 h2. Mocks
 
-Mocks provide a powerful tool for users of fog to experiment with their implementations much more quickly and without incurring costs.
-I usually save these for last, as implementing the requests and models provide some necessary context to finally put the mocks together.
-Your services mock class should have a data method that will return mocked data like so:
+Mocks provide a powerful tool for users of fog to experiment with their implementations much more quickly and without incurring costs. I usually save these for last, as implementing the requests and models provide some necessary context to finally put the mocks together. Your services mock class should have a data method that will return mocked data like so:
 
 <pre>
 module Fog
@@ -226,8 +209,7 @@ module Fog
 end
 </pre>
 
-The keys in this hash should represent a unique identifier of the user accessing the data and the value assigned should contain any default data that a new user might have.
-Any implemented mock requests should then return data retrieved from here or raise an error.
+The keys in this hash should represent a unique identifier of the user accessing the data and the value assigned should contain any default data that a new user might have. Any implemented mock requests should then return data retrieved from here or raise an error.
 For instance:
 
 <pre>
@@ -260,9 +242,6 @@ h3. Highlights
 
 h2. Summary
 
-That provides a lot more detail than you will probably need right away, but hopefully you can refer back to different sections as you need them.
-If you have any questions send me a github message or email me (address is on my profile).
-You should always start development by creating your own fork.
-When you feel confident about your fork, send me a pull request.
-Be forewarned that I may edit some things before it gets to master, but I'll do my best to take care of this in a timely manner.
+That provides a lot more detail than you will probably need right away, but hopefully you can refer back to different sections as you need them. If you have any questions send me a github message or email me (address is on my profile). You should always start development by creating your own fork. When you feel confident about your fork, send me a pull request. Be forewarned that I may edit some things before it gets to master, but I'll do my best to take care of this in a timely manner.
+
 Thanks again for your interest and let me know if there is anything else I can do to help.
