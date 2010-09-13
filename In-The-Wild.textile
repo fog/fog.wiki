@@ -1,0 +1,17 @@
+Here lies a listing of projects and products that are using fog.
+
+Please feel free to add your own, just please follow these rules for consistency and readability.
+
+  # Listings should be in alphabetical order and should have a link and list of services used.
+  # Projects are open source projects and should link to where the source code can be found.
+  # Products are non-open source and should link to where more information about the product can be found.
+
+Thanks for following these rules to keep the quality high and and the content useful!
+
+h2. Projects
+
+  * "Chef":http://github.com/opscode/chef = AWS => EC2, Slicehost, Terremark [vCloud Express], Rackspace [Servers]
+
+h2. Products
+
+  * "Engine Yard AppCloud":http://www.engineyard.com/cloud = AWS => [EC2, S3]
