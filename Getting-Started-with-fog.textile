@@ -29,7 +29,7 @@ Here's a sample .fog file configured:
 3. Create a directory (bucket) on S3:
 
 <pre>
-  directory = AWS.directories.create(:name => "fogRocks")
+  directory = AWS.directories.create(:key => "fogRocks")
 </pre>
 
 4. Save a file you wish to share via S3: 
