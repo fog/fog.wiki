@@ -16,6 +16,7 @@ h2. Projects
 
 h2. Products
 
+  * "DevStructure":http://devstructure.com/ = AWS => EC2, Rackspace => Servers, Slicehost
   * "Engine Yard AppCloud":http://www.engineyard.com/cloud = AWS => [EC2, S3]
   * "OpenFeint":http://openfeint.com = Blue Box Group => Blocks
   * "RowFeeder":https://rowfeeder.com = Blue Box Group => Blocks
