@@ -17,3 +17,4 @@ h2. Projects
 h2. Products
 
   * "Engine Yard AppCloud":http://www.engineyard.com/cloud = AWS => [EC2, S3]
+  * "RowFeeder":https://rowfeeder.com = Blue Box Group => Blocks
