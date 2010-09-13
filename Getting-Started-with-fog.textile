@@ -1,0 +1,128 @@
+fog is a tool that helps you interact with cloud services easily. It uses Models to provide a unified interface that allow easier interchangability between different cloud services. And when Models can't handle a server specific job, Requests come into play. fog also sports Mocks, allowing you to test easily.
+
+Currently fog supports the following cloud based services:
+
+* Amazon Elastic Compute Cloud (EC2)
+* Amazon Simple Storage Service (S3) 
+* Amazon SimpleDB
+* Rackspace Files
+* Rackspace Servers
+* Slicehost
+* Terremark vCloud Express
+
+h1. Rapidfire Session
+
+To get the feel of how fog works, we'll use fog to get an object from S3. 
+
+1. Set up a YAML file for your credentials: ~/.fog
+
+Here's a sample .fog file configured:
+
+<pre>
+:default:
+  :aws_access_key_id:     AKWEBAMAZ5T2I7MSAMFQ
+  :aws_secret_access_key: (secret_key_here)
+</pre>
+
+2. Enter fog's interactive session in Terminal by typing fog. This should confirm the default configuration was loaded and provides access to AWS.
+
+3. Create a directory (bucket) on S3:
+
+<pre>
+  directory = AWS.directories.create(:name => "fogRocks")
+</pre>
+
+4. Save a file you wish to share via S3: 
+
+<pre>
+  directory.files.create(:key => "filename.jpg", :body => File.open("Pictures/Sample.jpg"))
+</pre>
+
+5. Get its URL to share to the world: 
+
+<pre>
+  AWS[:s3].get_object_url('fogRocks', 'filename.jpg', Time.now + 20000)
+</pre>
+
+h1. Getting Started
+
+Not only fog is good We'll set up our EC2 instance here. It's assumed you have an AWS account and are signed up for Amazon EC2. 
+
+When you create servers with fog, you launch an instance in the Amazon Data Centers, which incur Amazon EC2 usage charges until you destroy the server. 
+
+Creating servers in EC2 requires you to pass Amazon Machine Image (AMI). AMIs contain all the software required to launch an instance according to your need. Please refer to Amazon EC2 Docs to know more about AMIs.
+
+Let's launch an instance on EC2 with this AMI: ami-22b0534b. This is a Linux image with Ruby 1.8.6, Rails 2.2 and all other required software included. 
+
+We've already configured a security group that allows SSH via port 22 and downloaded a key pair from AWS that we're going to use to launch this instance. This is not required, but will eventually help you connect to this instance via SSH. 
+
+<pre>
+  server = AWS.servers.create(:image_id => "ami-22b0534b", :groups => "simple_security", :key_name => "geemus")
+
+  Fog::AWS::EC2::Server
+    id"i-e95d0782",
+    architecturenil,
+    ami_launch_index0,
+    availability_zone"us-east-1c",
+    block_device_mapping[],
+    dns_name"",
+    groups["simple_security"],
+    flavor_id"m1.small",
+    image_id"ami-22b0534b",
+    ip_addressnil,
+    kernel_id"aki-f5c1219c",
+    key_name"geemus",
+    created_atMon May 17 13:28:00 UTC 2010,
+    monitoringfalse,
+    product_codes[],
+    private_dns_name"",
+    private_ip_addressnil,
+    ramdisk_id"ari-dbc121b2",
+    reason"",
+    root_device_namenil,
+    root_device_type"instance-store",
+    state"pending",
+    user_datanil
+</pre>
+
+And with that one command, you've literally skipped a multi-step wizard and launched an EC2 instance in one go. After a few minutes, the dashboard should show that the instance is running:
+
+!http://cl.ly/258e55ee11a95377acb0/content(Instances Dashboard)!
+
+The output in the console shows information about the instance launched. You can also retrieve information about your instance like this:
+
+<pre>
+server.flavor_id
+=> m1.small
+</pre>
+
+Let's connect to the server via SSH. We will use fog to get the DNS of our instance. That will help us connect to the instance via SSH. Let's see if the our instance is running, via fog:
+
+<pre>
+server.reload
+# output like above
+
+server.state
+=> "running"
+</pre>
+
+Alright, with that we can get the the address to SSH into.
+
+<pre>
+server.dns_name
+=> ec2-174-xxx-xxx-xxx.compute-1.amazonaws.com
+</pre>
+
+Using this address we can connect to the instance easily:
+
+<pre>
+ssh -i geemus.pem root@ec2-174-xxx-xxx-xxx.compute-1.amazonaws.com
+</pre>
+
+You are now logged in to the instance via SSH and continue to work. Once you're done, don't forget to destroy the instance. This command will initialize the termination process for the instance:
+
+<pre>
+  server.destroy
+</pre>
+
+Now that you've followed this guide, you're on your way to master cloud services with fog. We've a few more guides coming, so be sure to keep an eye here. 
