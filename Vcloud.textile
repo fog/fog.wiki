@@ -2,10 +2,7 @@ h1. VMWare Vcloud Provider
 
 h2. Features
 * Vcloud uses hrefs/urls, not ids. The Vcloud provider uses these urls internally and does as little munging (converting ids to hrefs) as possible.
-* The models are inheritable and you can delete attributes that you inherit.
 * Ability to mix in Extension modules over the base vcloud provider.
-* RSpec Tests. Everything should have tests.
-* Basic version support.
 
 Currently focusing on Terremark' s ECloud Service, but doing most of that as an extension module. Planning to refactor that for Terremark's Vcloud (possibly the worst naming conflict of all time) service sometime in the future.
 
@@ -23,5 +20,17 @@ pre.
       :module: Optional::Extension::Module
       :version: vX.Y  #Optional Version ... as reported via the above version_uri
 
-Use :version: to lock to a specific version.
+Use :version: to lock to a specific version (ex. ':version: v0.8b-ext2.3' )
 Use :module: to load a specific extension (currently there is only Fog::Vcloud:Terremark::Ecloud)
+
+h2. Model Hierarchy 
+
+vdcs
+|-servers
+|-public_ips
+|   |-internet_services
+|       |-nodes
+|-internet_services
+|-networks
+    |-ips
+        |-ip
