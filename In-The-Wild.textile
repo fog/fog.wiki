@@ -11,6 +11,7 @@ Thanks for following these rules to keep the quality high and and the content us
 h2. Projects
 
   * "Chef":http://github.com/opscode/chef = AWS => EC2, Slicehost, Terremark [vCloud Express], Rackspace [Servers]
+  * "Gaff":http://github.com/joewilliams/gaff = EC2, Slicehost
 
 h2. Products
 
