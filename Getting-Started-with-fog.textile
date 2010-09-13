@@ -46,7 +46,7 @@ Here's a sample .fog file configured:
 
 h1. Getting Started
 
-Not only fog is good We'll set up our EC2 instance here. It's assumed you have an AWS account and are signed up for Amazon EC2. 
+We'll set up our EC2 instance here. It's assumed you have an AWS account and are signed up for Amazon EC2. 
 
 When you create servers with fog, you launch an instance in the Amazon Data Centers, which incur Amazon EC2 usage charges until you destroy the server. 
 
