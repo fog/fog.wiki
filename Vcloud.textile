@@ -1,1 +1,10 @@
-FIXME
+h1. VMWare Vcloud Provider
+
+h2. Features
+* Vcloud uses hrefs/urls, not ids. The Vcloud provider uses these urls internally and does as little munging (converting ids to hrefs) as possible.
+* The models are inheritable and you can delete attributes that you inherit.
+* Ability to mix in Extension modules over the base vcloud provider.
+* RSpec Tests. Everything should have tests.
+* Basic version support.
+
+Currently focusing on Terremark' s ECloud Service, but doing most of that as an extension module. Planning to refactor that for Terremark's Vcloud (possibly the worst naming conflict of all time) service sometime in the future.
