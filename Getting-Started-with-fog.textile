@@ -35,7 +35,7 @@ Here's a sample .fog file configured:
 4. Save a file you wish to share via S3: 
 
 <pre>
-  directory.files.create(:key => "filename.jpg", :body => File.open("Pictures/Sample.jpg"))
+  directory.files.create(:key => "filename.jpg", :body => File.read("Pictures/Sample.jpg"))
 </pre>
 
 5. Get its URL to share to the world: 
