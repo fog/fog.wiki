@@ -1,4 +1,4 @@
-fog is a tool that helps you interact with cloud services easily. It uses Models to provide a unified interface that allow easier interchangability between different cloud services. And when Models can't handle a server specific job, Requests come into play. fog also sports Mocks, allowing you to test easily.
+fog is a tool that helps you interact with cloud services easily. It uses Models to provide a unified interface that allow easier interchangability between different cloud services and when Models can't handle a server specific job, Requests come into play. fog also sports Mocks, allowing you to test easily.
 
 Currently fog supports the following cloud based services:
 
@@ -12,7 +12,7 @@ Currently fog supports the following cloud based services:
 
 h1. Rapidfire Session
 
-To get the feel of how fog works, we'll use fog to get an object from S3. 
+To get a feel of how fog works, we'll use fog to get an object from S3. 
 
 1. Set up a YAML file for your credentials: ~/.fog
 
@@ -46,11 +46,11 @@ Here's a sample .fog file configured:
 
 h1. Getting Started
 
-We'll set up our EC2 instance here. It's assumed you have an AWS account and are signed up for Amazon EC2. 
+We'll set up our EC2 instance here. It's assumed you have an AWS account and are signed up with Amazon EC2. 
 
-When you create servers with fog, you launch an instance in the Amazon Data Centers, which incur Amazon EC2 usage charges until you destroy the server. 
+When you create servers with fog you launch an instance in the Amazon Data Centers, which incur Amazon EC2 usage charges until you destroy the server. 
 
-Creating servers in EC2 requires you to pass Amazon Machine Image (AMI). AMIs contain all the software required to launch an instance according to your need. Please refer to Amazon EC2 Docs to know more about AMIs.
+Creating servers in EC2 requires you to pass an Amazon Machine Image (AMI). AMIs contain all the software required to launch an instance according to your needs. Please refer to Amazon EC2 Docs to know more about AMIs.
 
 Let's launch an instance on EC2 with this AMI: ami-22b0534b. This is a Linux image with Ruby 1.8.6, Rails 2.2 and all other required software included. 
 
@@ -85,7 +85,7 @@ We've already configured a security group that allows SSH via port 22 and downlo
     user_datanil
 </pre>
 
-And with that one command, you've literally skipped a multi-step wizard and launched an EC2 instance in one go. After a few minutes, the dashboard should show that the instance is running:
+And with that one command you've skipped the multi-step wizard and launched an EC2 instance in one go. After a few minutes, the dashboard should show that the instance is running:
 
 !http://cl.ly/258e55ee11a95377acb0/content(Instances Dashboard)!
 
@@ -119,10 +119,10 @@ Using this address we can connect to the instance easily:
 ssh -i geemus.pem root@ec2-174-xxx-xxx-xxx.compute-1.amazonaws.com
 </pre>
 
-You are now logged in to the instance via SSH and continue to work. Once you're done, don't forget to destroy the instance. This command will initialize the termination process for the instance:
+You are now logged in to the instance via SSH and can continue to work. Once you're done, don't forget to destroy the instance. This command will initialize the termination process for the instance:
 
 <pre>
   server.destroy
 </pre>
 
-Now that you've followed this guide, you're on your way to master cloud services with fog. We've a few more guides coming, so be sure to keep an eye here. 
+Now that you've followed this guide you're on your way to master cloud services with fog. We've a few more guides coming, so be sure to keep an eye here. 
