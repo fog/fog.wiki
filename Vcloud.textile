@@ -3,6 +3,7 @@ h1. VMWare Vcloud Provider
 h2. Features
 * Vcloud uses hrefs/urls, not ids. The Vcloud provider uses these urls internally and does as little munging (converting ids to hrefs) as possible.
 * Ability to mix in Extension modules over the base vcloud provider.
+* Mocking support (incomplete ... but getting there)
 
 Currently focusing on Terremark' s ECloud Service, but doing most of that as an extension module. Planning to refactor that for Terremark's Vcloud (possibly the worst naming conflict of all time) service sometime in the future.
 
@@ -25,6 +26,8 @@ Use :module: to load a specific extension (currently there is only Fog::Vcloud:T
 
 h2. Model Hierarchy 
 
+h3. Fog::Vcloud::Terremark::Ecloud
+
 pre. 
 vdcs
 |-servers
@@ -32,6 +35,7 @@ vdcs
 |   |-internet_services
 |       |-nodes
 |-internet_services (creation won't work off these yet)
+|    |-nodes
 |-networks
     |-ips
         |-ip
