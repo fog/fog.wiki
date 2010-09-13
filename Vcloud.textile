@@ -22,3 +22,6 @@ pre.
       :password: 12345
       :module: Optional::Extension::Module
       :version: vX.Y  #Optional Version ... as reported via the above version_uri
+
+Use :version: to lock to a specific version.
+Use :module: to load a specific extension (currently there is only Fog::Vcloud:Terremark::Ecloud)
