@@ -8,3 +8,17 @@ h2. Features
 * Basic version support.
 
 Currently focusing on Terremark' s ECloud Service, but doing most of that as an extension module. Planning to refactor that for Terremark's Vcloud (possibly the worst naming conflict of all time) service sometime in the future.
+
+h2. ~/.fog settings
+
+h3. Example
+
+pre. 
+:default:
+  :vcloud:
+    :ecloud:        # the service Vcloud[:ecloud]
+      :version_uri: https://host.foo/path/to/vcloud/versions/url
+      :username: paul@foo.bar
+      :password: 12345
+      :module: Optional::Extension::Module
+      :version: vX.Y  #Optional Version ... as reported via the above version_uri
