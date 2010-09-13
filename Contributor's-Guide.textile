@@ -9,30 +9,23 @@ First and foremost you'll need to create a service, which should start from some
 <pre>
 module Fog
   module TheService
+    extend Fog::Service
 
-    def self.new(options={})
+    requires :necessary_credential
 
-      unless @required
-        # require TheService specific dependencies
-        @required = true
-      end
+    model_path 'path/to/models'
+    model 'name_of_collection'
+    model 'name_of_model'
 
-      unless options[:required_credential]
-        raise ArgumentError('required_credential is required to access the service')
-      end
-
-      if Fog.mocking?
-        Fog::TheService::Mock.new(options)
-      else
-        Fog::TheService::Real.new(options)
-      end
-
-    end
+    request_path 'path/to/requests'
+    request 'name_of_request'
 
     class Mock
+      include Collections
     end
 
     class Real
+      include Collections
     end
 
   end
@@ -40,8 +33,6 @@ end
 </pre>
 
 h3. Highlights:
-* the @required thing allows requires to wait until the service is being initialized, so people using other services will be able to avoid loading this stuff.
-* we want to fail early if they don't have all the right credentials (user/pass, key, etc).
 * we segregate between real and mock so it is easier to add stuff to one or the other later.
 * this is where any shared stuff will go, like making/signing requests
 
@@ -101,15 +92,7 @@ require 'fog/theservice/models/server'
 module Fog
   module TheService
 
-    class Real
-      def servers(attributes={})
-        Fog::TheService::Servers.new({
-          :connection => self
-        }.merge!(attributes))
-      end
-    end
-
-    class Mock
+    module Collections
       def servers(attributes={})
         Fog::TheService::Servers.new({
           :connection => self
@@ -140,7 +123,7 @@ end
 </pre>
 
 h3. Highlights
-* First make matching accessors for Real and Mock.
+* First make an accessor in the Collections model so it will be included in Real and Mock.
 * #model will take a reference to the class that will be instantiated to represent individual objects.
 * #all should get a list of servers from the provider and pass an array of attribute hashes, one per server, to load.
 * #get should take an identity reference and instantiate a new model object with an attribute hash returned from the remote server, or return nil of no such object exists.
