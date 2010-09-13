@@ -1,1 +1,12 @@
 Welcome to the fog wiki!
+
+If you are new to fog you should look at the "README":http://github.com/geemus/fog/blob/master/README.rdoc or [[Getting Started with fog]] guide.
+
+If you have been around the block a couple times check out the [[Contributor's Guide]] and see how to lend a hand.
+
+Enjoy, and let me know what I can do to continue improving fog!
+
+* Work for "twitter":http://twitter.com? I'd love to reclaim the unused "@fog":http://twitter.com/fog account!
+* Follow "@geemus":http://twitter.com/geemus on Twitter.
+* See upcoming work in the "tracker":http://www.pivotaltracker.com/projects/54635
+* Report bugs in "issues":http://github.com/geemus/fog/issues
