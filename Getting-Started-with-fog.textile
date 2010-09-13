@@ -9,6 +9,7 @@ Currently fog supports the following cloud based services:
 * Rackspace Servers
 * Slicehost
 * Terremark vCloud Express
+* Blue Box Group Blocks
 
 h1. Rapidfire Session
 
