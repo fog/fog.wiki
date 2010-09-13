@@ -8,13 +8,12 @@ First and foremost you'll need to create a service, which should start from some
 
 <pre>
 module Fog
-  module TheService
-    extend Fog::Service
+  class TheService < Fog::Service
 
     requires :necessary_credential
 
     model_path 'path/to/models'
-    model 'name_of_collection'
+    collection 'name_of_collection'
     model 'name_of_model'
 
     request_path 'path/to/requests'
@@ -43,7 +42,7 @@ You start with something like this:
 
 <pre>
 module Fog
-  module TheService
+  class TheService
 
     class Real
 
@@ -90,15 +89,7 @@ An example servers collection:
 require 'fog/collection'
 require 'fog/theservice/models/server'
 module Fog
-  module TheService
-
-    module Collections
-      def servers(attributes={})
-        Fog::TheService::Servers.new({
-          :connection => self
-        }.merge!(attributes))
-      end
-    end
+  class TheService
 
     class Servers < Fog::Collection
 
