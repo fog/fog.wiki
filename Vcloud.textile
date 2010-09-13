@@ -37,8 +37,10 @@ vdcs
 |-internet_services (creation won't work off these yet)
 |    |-nodes
 |-networks
-    |-ips
-        |-ip
+|   |-ips
+|       |-ip
+|-firewall_acls
+    |-firewall acl
 
 h2. Fog::Vcloud::Terremark::Ecloud 
 
