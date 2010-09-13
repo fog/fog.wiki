@@ -25,6 +25,7 @@ Use :module: to load a specific extension (currently there is only Fog::Vcloud:T
 
 h2. Model Hierarchy 
 
+pre. 
 vdcs
 |-servers
 |-public_ips
