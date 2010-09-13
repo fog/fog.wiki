@@ -57,7 +57,7 @@ Let's launch an instance on EC2 with this AMI: ami-22b0534b. This is a Linux ima
 We've already configured a security group that allows SSH via port 22 and downloaded a key pair from AWS that we're going to use to launch this instance. This is not required, but will eventually help you connect to this instance via SSH. 
 
 <pre>
-  server = AWS.servers.create(:image_id => "ami-22b0534b", :groups => "simple_security", :key_name => "geemus")
+  server = AWS.servers.create(:image_id => "ami-22b0534b", :key_name => "geemus")
 
   Fog::AWS::EC2::Server
     id"i-e95d0782",
@@ -66,7 +66,7 @@ We've already configured a security group that allows SSH via port 22 and downlo
     availability_zone"us-east-1c",
     block_device_mapping[],
     dns_name"",
-    groups["simple_security"],
+    groups["default"],
     flavor_id"m1.small",
     image_id"ami-22b0534b",
     ip_addressnil,
