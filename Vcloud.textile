@@ -39,8 +39,8 @@ vdcs
 |-networks
 |   |-ips
 |       |-ip
-|-firewall_acls
-    |-firewall acl
+|-firewall_acls  (read-only)
+    |-firewall acl  (read-only)
 
 h2. Fog::Vcloud::Terremark::Ecloud 
 
