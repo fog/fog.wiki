@@ -31,7 +31,7 @@ vdcs
 |-public_ips
 |   |-internet_services
 |       |-nodes
-|-internet_services
+|-internet_services (creation won't work off these yet)
 |-networks
     |-ips
         |-ip
