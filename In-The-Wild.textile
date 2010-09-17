@@ -3,8 +3,8 @@ Here lies a listing of projects and products that are using fog.
 Please feel free to add your own, just please follow these rules for consistency and readability.
 
   # Listings should be in alphabetical order and should have a link and list of services used.
-  # Projects are open source projects and should link to where the source code can be found.
-  # Products are non-open source and should link to where more information about the product can be found.
+  # Projects that are open source should link to where the source code can be found.
+  # Products that are not open source should link to where more information about the product can be found.
 
 Thanks for following these rules to keep the quality high and and the content useful!
 
