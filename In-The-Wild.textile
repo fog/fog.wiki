@@ -10,16 +10,16 @@ Thanks for following these rules to keep the quality high and and the content us
 
 h2. Projects
 
-  * "carrierwave":http://github.com/jnicklas/carrierwave = AWS => S3
-  * "chef":http://github.com/opscode/chef = AWS => EC2, Slicehost, Terremark [vCloud Express], Rackspace [Servers]
-  * "deckard":http://github.com/joewilliams/deckard = AWS => EC2
-  * "gaff":http://github.com/joewilliams/gaff = AWS => EC2, Slicehost
-  * "gemcutter":http://github.com/rubygems/gemcutter = AWS => S3
+  * "carrierwave":http://github.com/jnicklas/carrierwave = AWS => Storage
+  * "chef":http://github.com/opscode/chef = AWS => Compute, Slicehost => Compute, Terremark [vCloud Express], Rackspace => Compute
+  * "deckard":http://github.com/joewilliams/deckard = AWS => Compute
+  * "gaff":http://github.com/joewilliams/gaff = AWS => Compute, Slicehost => Compute
+  * "gemcutter":http://github.com/rubygems/gemcutter = AWS => Storage
 
 h2. Products
 
-  * "DevStructure":http://devstructure.com/ = AWS => EC2, Rackspace => Servers, Slicehost
-  * "Engine Yard AppCloud":http://www.engineyard.com/cloud = AWS => [EC2, S3]
-  * "iSwifter":http://iswifter.youwebinc.com/ = Blue Box Group => Blocks
-  * "OpenFeint":http://openfeint.com = Blue Box Group => Blocks
-  * "RowFeeder":https://rowfeeder.com = Blue Box Group => Blocks
+  * "DevStructure":http://devstructure.com/ = AWS => Compute, Rackspace => Compute, Slicehost => Compute
+  * "Engine Yard AppCloud":http://www.engineyard.com/cloud = AWS => [Compute, Storage]
+  * "iSwifter":http://iswifter.youwebinc.com/ = Blue Box Group => Compute
+  * "OpenFeint":http://openfeint.com = Blue Box Group => Compute
+  * "RowFeeder":https://rowfeeder.com = Blue Box Group => Compute
