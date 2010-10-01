@@ -7,10 +7,10 @@ h3. Amazon Web Services (AWS)
   * "Documentation":http://aws.amazon.com/documentation/
   * "Signup":https://aws-portal.amazon.com/gp/aws/developer/registration/index.html
   * *Compute* ["API":http://docs.amazonwebservices.com/AWSEC2/latest/APIReference/query-apis.html]
-    * todo: spot instance requests
-    * todo: image requests
-    * todo: modify requests
-    * todo: tag requests
+    ** todo: spot instance requests
+    ** todo: image requests
+    ** todo: modify requests
+    ** todo: tag requests
   * *ELB* ["API":http://docs.amazonwebservices.com/ElasticLoadBalancing/latest/DeveloperGuide/CHAP_LoadBalancing_OpListAlphabetical.html]
   * *SimpleDB* ["API":http://docs.amazonwebservices.com/AmazonSimpleDB/latest/DeveloperGuide/SDB_API_Operations.html]
   * *Storage* ["API":http://docs.amazonwebservices.com/AmazonS3/latest/API/APIRest.html]
@@ -27,12 +27,12 @@ h3. Rackspace
   * "Signup":https://www.rackspacecloud.com/signup
   * *Compute* ["API(pdf)":http://docs.rackspacecloud.com/servers/api/cs-devguide-latest.pdf]
   * *Storage* ["API(pdf)":http://docs.rackspacecloud.com/files/api/cf-devguide-latest.pdf]
-    * todo: cdn support
+    ** todo: cdn support
 
 h3. Slicehost
   * "Signup":https://manage.slicehost.com/customers/new
   * *Compute* ["API(pdf)":http://articles.slicehost.com/assets/2008/10/3/Slicehost_API-17.pdf]
-    * todo: dns requests
+    ** todo: dns requests
 
 h3. Terremark
   * "Signup":https://signup.vcloudexpress.terremark.com/
@@ -43,23 +43,23 @@ h2. Little Support
 h3. GoGrid
   * "Signup":http://www.gogrid.com/signUp
   * *Compute* ["API":http://wiki.gogrid.com/wiki/index.php/API]
-    * todo: most requests still need implemented
-    * todo: mocks for existing requests
-    * todo: models for flavor/image/server
+    ** todo: most requests still need implemented
+    ** todo: mocks for existing requests
+    ** todo: models for flavor/image/server
 
 h3. Linode
   * "Signup":https://www.linode.com/signup/ (signup for a small vps and don't select a region for it afterward)
   * *Compute* ["API":http://www.linode.com/api/]
-    * todo: most requests still need implemented
-    * todo: mocks for existing requests
-    * todo: models for flavor/image/server
+    ** todo: most requests still need implemented
+    ** todo: mocks for existing requests
+    ** todo: models for flavor/image/server
 
 h3. NewServers
   * "Signup":https://noc.newservers.com/register
   * *Compute* ["API":http://www.newservers.com/api.html]
-    * todo: most requests still need implemented
-    * todo: mocks for existing requests
-    * todo: models for flavor/image/server
+    ** todo: most requests still need implemented
+    ** todo: mocks for existing requests
+    ** todo: models for flavor/image/server
 
 h2. No Support (yet)
 
