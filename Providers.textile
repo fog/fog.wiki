@@ -50,7 +50,7 @@ h2. No Support (yet)
 
 h3. FlexiScale
   * "Signup":http://www.flexiant.com/products/flexiscale/signup/
-  * *Compute* ["API(pdf):http://www.flexiant.com/wp-content/uploads/2010/09/FlexiScaleAPI-FAPI-01-100803.pdf]
+  * *Compute* ["API(pdf)":http://www.flexiant.com/wp-content/uploads/2010/09/FlexiScaleAPI-FAPI-01-100803.pdf]
 
 h3. Hosting.com
   * "Signup":http://www.hosting.com/services/platform-services/cloud/vcloud-express
