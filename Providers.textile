@@ -1,0 +1,77 @@
+Catalog of links to useful stuff for the various providers, sorted alphabetically and grouped by level of current implementation.
+Feel free to add more providers that may be good to implement to no support and we'll keep working down the list as time allows.
+
+h2. Much Support
+
+h3. Amazon Web Services (AWS)
+  * "Documentation":http://aws.amazon.com/documentation/
+  * "Signup":https://aws-portal.amazon.com/gp/aws/developer/registration/index.html
+  * *Compute* ["API":http://docs.amazonwebservices.com/AWSEC2/latest/APIReference/query-apis.html]
+  * *ELB* ["API":http://docs.amazonwebservices.com/ElasticLoadBalancing/latest/DeveloperGuide/CHAP_LoadBalancing_OpListAlphabetical.html]
+  * *SimpleDB* ["API":http://docs.amazonwebservices.com/AmazonSimpleDB/latest/DeveloperGuide/SDB_API_Operations.html]
+  * *Storage* ["API":http://docs.amazonwebservices.com/AmazonS3/latest/API/APIRest.html]
+
+h3. Blue Box Group (Bluebox)
+  * "Signup":https://www.blueboxgrp.com/solutions/simple/order (signup for a small vps, then contact support to get it shut down)
+  * *Compute* ["API":https://boxpanel.blueboxgrp.com/public/the_vault/index.php/Blocks_API]
+
+h3. Google
+  * "Signup":http://gs-signup-redirect.appspot.com/
+  * *Storage* ["API":http://code.google.com/apis/storage/docs/developer-guide.html]
+
+h3. Rackspace
+  * "Signup":https://www.rackspacecloud.com/signup
+  * *Compute* ["API(pdf)":http://docs.rackspacecloud.com/servers/api/cs-devguide-latest.pdf]
+  * *Storage* ["API(pdf)":http://docs.rackspacecloud.com/files/api/cf-devguide-latest.pdf]
+
+h3. Slicehost
+  * "Signup":https://manage.slicehost.com/customers/new
+  * *Compute* ["API(pdf)":http://articles.slicehost.com/assets/2008/10/3/Slicehost_API-17.pdf]
+
+h3. Terremark
+  * "Signup":https://signup.vcloudexpress.terremark.com/
+  * *VCloud* ["API":https://community.vcloudexpress.terremark.com/en-us/product_docs/w/wiki/api-documentation.aspx]
+
+h2. Little Support
+
+h3. GoGrid
+  * "Signup":http://www.gogrid.com/signUp
+  * *Compute* ["API":http://wiki.gogrid.com/wiki/index.php/API]
+
+h3. Linode
+  * "Signup":https://www.linode.com/signup/ (signup for a small vps and don't select a region for it afterward)
+  * *Compute* ["API":http://www.linode.com/api/]
+
+h3. NewServers
+  * "Signup":https://noc.newservers.com/register
+  * *Compute* ["API":http://www.newservers.com/api.html]
+
+h2. No Support (yet)
+
+h3. FlexiScale
+  * "Signup":http://www.flexiant.com/products/flexiscale/signup/
+  * *Compute* ["API(pdf):http://www.flexiant.com/wp-content/uploads/2010/09/FlexiScaleAPI-FAPI-01-100803.pdf]
+
+h3. Hosting.com
+  * "Signup":http://www.hosting.com/services/platform-services/cloud/vcloud-express
+  * *Compute* ["API(pdf)":http://www.hosting.com/media/270671/api.pdf]
+
+h3. IBM
+  * "Signup":http://www-935.ibm.com/services/us/igs/cloud-development/
+  * *Compute* ["API":http://www-180.ibm.com/cloud/enterprise/beta/ram/assetDetail/generalDetails.faces?guid={AE9C1E74-F8C5-A11C-DDE3-D0E6F12515FE}"]
+
+h3. RimuHosting
+  * "Signup":http://rimuhosting.com/order/startorder1.jsp
+  * *Compute* ["API":http://apidocs.rimuhosting.com/jaxrsdocs/index.html]
+
+h3. SoftLayer
+  * "Signup":http://www.softlayer.com/cloudlayer/build-your-own-cloud/
+  * *Compute* ["API":http://sldn.softlayer.com/wiki/index.php/The_SoftLayer_API]
+
+h3. Voxel
+  * "Signup":http://www.voxel.net/signup/
+  * *Compute* ["API":http://http://api.voxel.net/docs/version/1.0/]
+
+h3. VPS.net
+  * "Signup":https://www.vps.net/vps-signup
+  * *Compute* ["API":http://www.vps.net/api/]
