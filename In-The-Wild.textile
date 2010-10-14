@@ -15,6 +15,7 @@ h2. Projects
   * "deckard":http://github.com/joewilliams/deckard = AWS => Compute
   * "gaff":http://github.com/joewilliams/gaff = AWS => Compute, Slicehost => Compute
   * "gemcutter":http://github.com/rubygems/gemcutter = AWS => Storage
+  * "plover":http://github.com/railsmachine/plover = AWS => Computer
 
 h2. Products
 
