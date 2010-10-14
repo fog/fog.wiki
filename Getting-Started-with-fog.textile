@@ -42,7 +42,7 @@ Here's a sample .fog file configured:
 5. Get its URL to share to the world: 
 
 <pre>
-  AWS[:s3].get_object_url('fogRocks', 'filename.jpg', Time.now + 20000)
+  AWS[:storage].get_object_url('fogRocks', 'filename.jpg', Time.now + 20000)
 </pre>
 
 h1. Getting Started
