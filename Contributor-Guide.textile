@@ -2,6 +2,8 @@ First off, high five for coming to visit this page.  You are my new hero.
 
 Now then, some of the what makes it tick and why. For simplicity let's pretend you want to implement a new service, from scratch. I will walk through the requisite pieces and important things to keep in mind as you go.
 
+But, before I dive too deep, I'll leave you with an out.  Another great way to help fog is to pick your favorite project that uses a cloud service, but doesn't yet use fog, and help them update to the new hotness.  That way everybody wins!
+
 h2. The Service
 
 First and foremost you'll need to create a service, which should start from something like:
