@@ -2,7 +2,7 @@ Welcome to the fog wiki!
 
 If you are new to fog you should look at the "README":http://github.com/geemus/fog/blob/master/README.rdoc, [[Getting Started with fog]] guide or check [[In The Wild]] for information about others already using fog.
 
-If you have been around the block a couple times check out the [[Contributor's Guide]] and see how to lend a hand or check [[In The Wild]] to make sure you are included in our list of users.
+If you have been around the block a couple times check out the [[Contributor Guide]] and see how to lend a hand or check [[In The Wild]] to make sure you are included in our list of users.
 
 Enjoy, and let me know what I can do to continue improving fog!
 
