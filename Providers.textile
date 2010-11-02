@@ -6,6 +6,7 @@ h2. Much Support
 h3. Amazon Web Services (AWS)
   * "Documentation":http://aws.amazon.com/documentation/
   * "Signup":https://aws-portal.amazon.com/gp/aws/developer/registration/index.html
+  * *CDN* ["API":http://docs.amazonwebservices.com/AmazonCloudFront/latest/APIReference]
   * *Compute* ["API":http://docs.amazonwebservices.com/AWSEC2/latest/APIReference/query-apis.html]
     ** todo: spot instance requests
     ** todo: image requests
@@ -25,9 +26,9 @@ h3. Google
 
 h3. Rackspace
   * "Signup":https://www.rackspacecloud.com/signup
+  * *CDN* ["API(pdf)":http://docs.rackspacecloud.com/files/api/cf-devguide-latest.pdf]
   * *Compute* ["API(pdf)":http://docs.rackspacecloud.com/servers/api/cs-devguide-latest.pdf]
   * *Storage* ["API(pdf)":http://docs.rackspacecloud.com/files/api/cf-devguide-latest.pdf]
-    ** todo: cdn support
 
 h3. Slicehost
   * "Signup":https://manage.slicehost.com/customers/new
