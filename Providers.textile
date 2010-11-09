@@ -64,6 +64,10 @@ h3. NewServers
 
 h2. No Support (yet)
 
+h3. Brightbox
+  * "Signup":http://beta.brightbox.com/beta#signup
+  * *Compute* ["API":https://api.gb1.brightbox.com/1.0/]
+
 h3. FlexiScale
   * "Signup":http://www.flexiant.com/products/flexiscale/signup/
   * *Compute* ["API(pdf)":http://www.flexiant.com/wp-content/uploads/2010/09/FlexiScaleAPI-FAPI-01-100803.pdf]
