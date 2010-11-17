@@ -20,6 +20,10 @@ h3. Blue Box Group (Bluebox)
   * "Signup":https://www.blueboxgrp.com/solutions/simple/order (signup for a small vps, then contact support to get it shut down)
   * *Compute* ["API":https://boxpanel.blueboxgrp.com/public/the_vault/index.php/Blocks_API]
 
+h3. Brightbox
+  * "Signup":http://beta.brightbox.com/beta#signup
+  * *Compute* ["API":https://api.gb1.brightbox.com/1.0/]
+
 h3. Google
   * "Signup":http://gs-signup-redirect.appspot.com/
   * *Storage* ["API":http://code.google.com/apis/storage/docs/developer-guide.html]
@@ -63,10 +67,6 @@ h3. NewServers
     ** todo: models for flavor/image/server
 
 h2. No Support (yet)
-
-h3. Brightbox
-  * "Signup":http://beta.brightbox.com/beta#signup
-  * *Compute* ["API":https://api.gb1.brightbox.com/1.0/]
 
 h3. FlexiScale
   * "Signup":http://www.flexiant.com/products/flexiscale/signup/
