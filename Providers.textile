@@ -66,6 +66,10 @@ h3. NewServers
     ** todo: mocks for existing requests
     ** todo: models for flavor/image/server
 
+h3. Zerigo
+  * "Signup":https://www.zerigo.com/signup/dns
+  * *DNS* ["API":http://www.zerigo.com/docs/apis/dns/1.1]
+
 h2. No Support (yet)
 
 h3. FlexiScale
