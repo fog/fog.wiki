@@ -12,3 +12,4 @@ Enjoy, and let me know what I can do to continue improving fog!
 * Report bugs in "issues":http://github.com/geemus/fog/issues
 * Learn about "contributing":http://wiki.github.com/geemus/fog/contributor-guide or find more info about the [[Providers]] (including some todo items)
 * See what already uses fog and add your own stuff to "the list":http://wiki.github.com/geemus/fog/in-the-wild
+* Check out blog posts and other mentions from elsewhere [[press]]
