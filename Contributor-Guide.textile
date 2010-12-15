@@ -1,8 +1,18 @@
 First off, high five for coming to visit this page.  You are my new hero.
 
+h2. Overview
+
+* Organize your patches by keeping all related changes together in a topic branch.
+* Rebase your branch against master before submitting a pull request (and squish any 'oops' or work in progress commits).
+* Submit changes as pull requests describing what the changes should cover and referencing issues (if any).
+* Use 'tags' in your commits to indicate the scope, so things like '[aws|compute] fixed something'.
+* Write and run tests.  Tests should follow through usage workflows and ought to pass both with mocking on and off.
+
+h2. Deep dive
+
 Now then, some of the what makes it tick and why. For simplicity let's pretend you want to implement a new service, from scratch. I will walk through the requisite pieces and important things to keep in mind as you go.
 
-But, before I dive too deep, I'll leave you with an out.  Another great way to help fog is to pick your favorite project that uses a cloud service, but doesn't yet use fog, and help them update to the new hotness.  That way everybody wins!
+But, before I dive too deep, I'll leave you with an out.  Other great ways to contribute are fixing bugs, writing documentation or helping port other projects to use fog. That way everybody wins!
 
 h2. The Service
 
