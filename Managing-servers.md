@@ -74,7 +74,7 @@ server.ready? #True If the server is running
 # or
 
 if server.state == 'running' 
-  server.stop
+  server.destroy
 end
 ```
 
