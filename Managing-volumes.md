@@ -65,7 +65,7 @@ volume.ready? #True If the volume is available
 # or
 
 if volume.state == 'available' 
-  volume.stop
+  volume.destroy
 end
 ```
 
