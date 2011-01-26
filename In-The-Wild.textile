@@ -24,3 +24,4 @@ h2. Products
   * "iSwifter":http://iswifter.youwebinc.com/ = Blue Box Group => Compute
   * "OpenFeint":http://openfeint.com = Blue Box Group => Compute
   * "RowFeeder":https://rowfeeder.com = Blue Box Group => Compute
+  * "PHPFog":https://phpfog.com = PHPFog => Compute
