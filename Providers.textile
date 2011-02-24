@@ -94,7 +94,7 @@ h3. SoftLayer
 
 h3. Voxel
   * "Signup":http://www.voxel.net/signup/
-  * *Compute* ["API":http://http://api.voxel.net/docs/version/1.0/]
+  * *Compute* ["API":http://www.voxel.net/api]
 
 h3. VPS.net
   * "Signup":https://www.vps.net/vps-signup
