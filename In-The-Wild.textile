@@ -25,3 +25,4 @@ h2. Products
   * "OpenFeint":http://openfeint.com = Blue Box Group => Compute
   * "RowFeeder":https://rowfeeder.com = Blue Box Group => Compute
   * "PHPFog":https://phpfog.com = PHPFog => Compute
+  * "Viximo":http://viximo.com = AWS => Compute
