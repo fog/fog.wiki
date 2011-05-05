@@ -1,15 +1,1 @@
-Welcome to the fog wiki!
-
-If you are new to fog you should look at the "README":http://github.com/geemus/fog/blob/master/README.rdoc, [[Getting Started with fog]] guide or check [[In The Wild]] for information about others already using fog.
-
-If you have been around the block a couple times check out the [[Contributor Guide]] and see how to lend a hand or check [[In The Wild]] to make sure you are included in our list of users.
-
-Enjoy, and let me know what I can do to continue improving fog!
-
-* Follow "@fog":http://twitter.com/fog and/or "@geemus":http://twitter.com/geemus on Twitter.
-* Discuss in irc on the "#ruby-fog":irc://irc.freenode.net/ruby-fog channel on Freenode or via email on the "mailing list":http://groups.google.com/group/ruby-fog
-* See upcoming work in the "tracker":http://www.pivotaltracker.com/projects/54635
-* Report bugs in "issues":http://github.com/geemus/fog/issues
-* Learn about "contributing":http://wiki.github.com/geemus/fog/contributor-guide or find more info about the [[Providers]] (including some todo items)
-* See what already uses fog and add your own stuff to "the list":http://wiki.github.com/geemus/fog/in-the-wild
-* Check out blog posts and other mentions from elsewhere in the [[press]]
+The wiki is deprecated as an information source, everything is (or should be) moved to "fog.io":http://fog.io
