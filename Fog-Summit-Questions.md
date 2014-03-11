@@ -1,4 +1,6 @@
-## Design Considerations
+### Core team
+
+Much of the purpose of having a summit meeting is to develop a shared vision. As a large project with several active contributors, Fog would likely benefit from having a  "core team" as the only contributors with commit privileges. Core team membership would confer responsibility for triaging PRs, engaging with PR submitters, and steering them toward conventions.
                                                                                                                                                                                                                                                                                                                                                                             
 ### Side effects in initialize
 
