@@ -14,3 +14,18 @@ Fog providers tend to maintain the following sorts of information in instance va
 These are unrelated ideas and, as such, should probably be maintained in separate objects.
 
 For example, identifying information and tokens returned from services could be stored in a returned "context" or "session" object that is used as currency between Fog Service objects.
+
+### Service Abstractions
+
+Some of our Fog abstractions are starting to degrade. For example, most compute providers have key pair functionality, but the names of the collections, models, and their attributes all seem to differ. In order to address this propose the following goals:
+
+* Audit existing collections, models, and attributes for commonalities
+* Develop fog dictionary
+* Identify mandatory collections, models, and attributes for different services
+* Develop tests to help alert maintainers of divergent providers
+* Do we need a way to identity vendor extensions to models/collections? If so, do we need a process to get them promoted to something that's mandatory
+
+### Other
+
+* Generators for services/providers?
+* Do we need to refine the current docs?
