@@ -1,7 +1,8 @@
 ## Design Considerations
                                                                                                                                                                                                                                                                                                                                                                             
-### Side effects in initialize                                                                                                                                                                    
-                                                                                                                                                                                                  Fog providers tend to maintain the following sorts of information in instance variables:                                                                                                                                                                                                                                                                                                            
+### Side effects in initialize
+
+Fog providers tend to maintain the following sorts of information in instance variables:                                                                                                                                                                                                                                                                                                            
 
 * User-identifying information, e.g. access keys, tokens, user names, etc.
 * Service-speciic information, e.g. URLs, regions, etc.
