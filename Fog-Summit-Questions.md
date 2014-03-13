@@ -33,3 +33,5 @@ Some of our Fog abstractions are starting to degrade. For example, most compute 
 
 * Generators for services/providers?
 * Do we need to refine the current docs?
+* Running CI against live clouds?
+* Debugging/logging. (EXCON_DEBUG can be hard to read)
