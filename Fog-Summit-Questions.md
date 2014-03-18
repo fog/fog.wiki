@@ -7,13 +7,14 @@ Much of the purpose of having a summit meeting is to develop a shared vision. As
  * Would they own fog-core?
  * Future of fog repository?
  * Do we have owners for all sub-projects?
+ * Reducing area of responsibility per member (especially for @geemus) would be great.
 
 ### The BIG 2.0 (and 3.0)
 
 Drawing a line in the sand as to when we are creating a backwards incompatible version of fog.
 
 * Remove 1.8.7 support requirement
-* Remove unsupported providers
+* Remove unsupported providers (and do we kill them, move them, add warnings, all/none/other)
                                                                                                                                                                                                                                                                                                         
 ### Side effects in initialize
 
@@ -31,7 +32,7 @@ For example, identifying information and tokens returned from services could be 
 Some of our Fog abstractions are starting to degrade. For example, most compute providers have key pair functionality, but the names of the collections, models, and their attributes all seem to differ. In order to address this propose the following goals:
 
 * Audit existing collections, models, and attributes for commonalities
-* Develop fog dictionary
+* Define fog interface contracts
 * Identify mandatory collections, models, and attributes for different services
 * Develop tests to help alert maintainers of divergent providers
 * Do we need a way to identity vendor extensions to models/collections? If so, do we need a process to get them promoted to something that's mandatory
@@ -41,7 +42,7 @@ Some of our Fog abstractions are starting to degrade. For example, most compute 
 
 If we focus on Fog as a library should we work with a number of projects that rely on fog to get master/major releases integrated into their test suites?
 
-It may help basing service abstractions on real use cases like `vagrant` (compute) or `carrierwave` (storage) when deciding what is the the minimum viable interfaces.
+It may help basing service abstractions on real use cases like `vagrant` (compute) or `carrierwave` (storage) when deciding what is the the minimum viable interfaces. This legwork has been rather valuable historically.
 
 ### Release Process
 
@@ -53,7 +54,8 @@ It may help basing service abstractions on real use cases like `vagrant` (comput
 
 * Generators for services/providers?
 * Do we need to refine the current docs?
+* How can we improve documentation/getting started/etc?
 * Running CI against live clouds?
-* Debugging/logging. (EXCON_DEBUG can be hard to read)
+* Debugging/logging. (EXCON_DEBUG can be hard to read, we could also update EXCON)
 * Code style guidelines
 * CLI wrapper to make `fog` a standalone tool for shell usage rather than a REPL
