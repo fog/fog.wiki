@@ -50,6 +50,14 @@ It may help basing service abstractions on real use cases like `vagrant` (comput
 * Move to Scheduled releases? Every month, within a scheduled week. (like Docker recently announced - http://blog.docker.io/category/docker-releases/)
 * Remove dependency on Wes (and his personal accounts and credit card details!)
 
+### HTTP abstraction layer
+
+Fog providers should never be exposed to Excon directly or to Exceptions raised from Excon.  There should be a layer of separation between Fog and its HTTP Provider.
+
+#### Misc TODOs for HTTP layer
+
+* URL encode all URLs on every request before they go out. Doing this anywhere else in Fog is a leak of the HTTP abstraction.
+
 ### Other
 
 * Generators for services/providers?
