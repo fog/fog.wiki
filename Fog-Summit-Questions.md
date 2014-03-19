@@ -59,3 +59,4 @@ It may help basing service abstractions on real use cases like `vagrant` (comput
 * Debugging/logging. (EXCON_DEBUG can be hard to read, we could also update EXCON)
 * Code style guidelines
 * CLI wrapper to make `fog` a standalone tool for shell usage rather than a REPL
+* Should fog be thread safe?
