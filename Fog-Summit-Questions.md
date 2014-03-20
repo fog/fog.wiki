@@ -65,6 +65,7 @@ Fog providers should never be exposed to Excon directly or to Exceptions raised 
 * How can we improve documentation/getting started/etc?
 * Running CI against live clouds?
 * Debugging/logging. (EXCON_DEBUG can be hard to read, we could also update EXCON)
+* Instrumentation
 * Code style guidelines
 * CLI wrapper to make `fog` a standalone tool for shell usage rather than a REPL
 * Should fog be thread safe?
