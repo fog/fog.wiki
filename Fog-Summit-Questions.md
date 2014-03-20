@@ -38,6 +38,50 @@ Some of our Fog abstractions are starting to degrade. For example, most compute 
 * Do we need a way to identity vendor extensions to models/collections? If so, do we need a process to get them promoted to something that's mandatory
 * Should we hide requests by default? So encourage use of the abstractions (ActiveRecord) without resorting to API specific calls (DB SQL).
 
+### Versioning/discovery of Services
+
+As the fog project continues to grow, versioning and discovery will be come much more critical as a core component of the project. Discuss common versioning/discovery approach for services, with the goal being to not require the typical fog user to know about versions in play, yet allow access to a specific version if necessary.
+Facilitator: Chris Johnson
+
+### Authentication and service interaction
+
+Where/how should authentication take place and how should that play with interaction across services? Currently, you have to authenticate within the context of a specific service. Ideally, you would:
+* auth against an Identity endpoint irrespective of version (of Identity)
+* attempt discovery of available services and their endpoints
+* Interact across services without having to re-auth against each service
+
+Consider separate initialize/action of a new service (ex: Aviator). Clearly a deviation from historical fog approach but worth considering.
+
+### Caching within collections
+
+Entertain discussion around if/when to use cached local copies of collections vs hitting the service each time? How do we build the collection models with this in mind? Is this something that is always done, or just where we have the potential for huge collections of objects (object storage?)
+
+How do we want to manage the interaction at the model layer between the user and these collections? Specifically, how do we handle caching, cache invalidation/freshening, and operations against members of the collection.
+
+Do we want to see Fog standardize which methods in Models and Collections are lazy and which perform an HTTP query?
+
+### Model CRUD semantics/patterns
+
+How should we approach the building of models? new/update/save? Explicit creates and updates? public or private creates/updates? What should be returned from create/update/destroy/save? object, or true/false?
+
+We should discuss what types of methods should be on the model. Do we provide "syntactic sugar" or not? ex: "update_password", "update_tenant", etc.
+
+Should we add the same methods to multiple models for ease for developer? ex: "add_role_to_user_on_tenant" -> tenant, role, user.
+
+Consider using "persisted? ? update : create" approach as a general approach within models. Discourage pattern of SAVE throwing an error when potential to re-save an existing object, thereby creating a new object. Avoid chance of getting error altogether. Make save more intelligent.
+
+Consider use of a generator for models to propogate best practices in the creation of models. Would make the above easier to propogate. Would also allow coments to warn against gotchas like attr_accessor killing the ability to update based on the model's attributes (ex: tenant).
+
+Review ActiveModel for re-use or application of approaches taken from that effort.
+
+### Services abstraction
+
+Organization of requests in the context of larger discussion of how to simplify/refactor the fog::model
+* need to be able to organize actual request classes into folders
+* need to be able to organize the references to each request via the "request" macro within the service class
+* consider simplifying the "magic" within the model.rb to be more rubyish
+
+
 ### Reference Projects
 
 If we focus on Fog as a library should we work with a number of projects that rely on fog to get master/major releases integrated into their test suites?
@@ -57,6 +101,25 @@ Fog providers should never be exposed to Excon directly or to Exceptions raised 
 #### Misc TODOs for HTTP layer
 
 * URL encode all URLs on every request before they go out. Doing this anywhere else in Fog is a leak of the HTTP abstraction.
+* Handle all Excon status codes correctly within the request layer.
+* Include the ability to log any HTTP calls.
+* Wrap response, status code and return as a bare hash, or intelligent object to caller.
+* Catch any exceptions and raise an exception that the caller understands.
+* Allow folks to hit the request layer directly, but properly isolate the abstratcion and not allow leakage across the boundry.
+
+### Higher level clients
+
+Discuss the need for a higher level of abstraction within the fog project, including the ability to authenticate once and hit multiple services simply and easily.
+
+
+### Structure
+
+Discuss the structure of fog and its ecosystem of providers:
+* Same repo?
+* Same gem or different gems?
+* fog needs to be more curated (by core team?)
+* Conformant providers only in fog?
+* Non-conformant providers get pulled out and need a separate gem install?
 
 ### Other
 
