@@ -122,7 +122,11 @@ Discuss the structure of fog and its ecosystem of providers:
 * Non-conformant providers get pulled out and need a separate gem install?
 * File and directory names conforming consistently to module and class names?
 ** Now, for instance, we have fog/rackspace/compute_v2.rb contains Fog::Compute::RackspaceV2. My brain is hurting as I type this; it cannot handle the inconsistency.
-
+** Fog module contains too many disparate constants
+*** Providers
+*** Services
+*** Built-ins/utilities, e.g. JSON, UUID, etc.
+** Could these be broken into 3 top level modules instead? I realize we have the `Fog::services` and Fog::providers` helpers but I would rather use plain old Ruby to introspect than rely on library-specific helpers.
 ### Other
 
 * Generators for services/providers?
