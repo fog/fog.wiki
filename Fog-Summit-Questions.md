@@ -120,6 +120,8 @@ Discuss the structure of fog and its ecosystem of providers:
 * fog needs to be more curated (by core team?)
 * Conformant providers only in fog?
 * Non-conformant providers get pulled out and need a separate gem install?
+* File and directory names conforming consistently to module and class names?
+** Now, for instance, we have fog/rackspace/compute_v2.rb contains Fog::Compute::RackspaceV2. My brain is hurting as I type this; it cannot handle the inconsistency.
 
 ### Other
 
