@@ -126,7 +126,7 @@ Discuss the structure of fog and its ecosystem of providers:
     * Providers
     * Services
     * Built-ins/utilities, e.g. JSON, UUID, etc.
-  * Could these be broken into 3 top level modules instead? I realize we have the `Fog::services` and Fog::providers` helpers but I would rather use plain old Ruby to introspect than rely on library-specific helpers.
+  * Could these be broken into 3 top level modules instead? I realize we have the `Fog::services` and `Fog::providers` helpers but I would rather use plain old Ruby to introspect than rely on library-specific helpers.
 ### Other
 
 * Generators for services/providers?
