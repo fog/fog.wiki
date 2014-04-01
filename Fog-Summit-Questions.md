@@ -139,3 +139,4 @@ Discuss the structure of fog and its ecosystem of providers:
 * CLI wrapper to make `fog` a standalone tool for shell usage rather than a REPL
 * Should fog be thread safe?
 * Async HTTP?
+* Should we allow indifferent access to hashes?
