@@ -140,3 +140,4 @@ Discuss the structure of fog and its ecosystem of providers:
 * Should fog be thread safe?
 * Async HTTP?
 * Should we allow indifferent access to hashes?
+* [Fog::Collection violates Array contract](https://github.com/fog/fog/issues/1973)
