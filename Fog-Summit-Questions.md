@@ -40,7 +40,7 @@ Some of our Fog abstractions are starting to degrade. For example, most compute 
 
 ### Versioning/discovery of Services
 
-As the fog project continues to grow, versioning and discovery will be come much more critical as a core component of the project. Discuss common versioning/discovery approach for services, with the goal being to not require the typical fog user to know about versions in play, yet allow access to a specific version if necessary.
+As the fog project continues to grow, versioning and discovery will be come much more critical as a core component of the project. Discuss common versioning/discovery approach for services, with the goal being to not require the typical fog user to know about versions in play, yet allow access to a specific version if necessary. We have a clean, working example in the new OpenStack client that can be used as a source for discussion.
 Facilitator: Chris Johnson
 
 ### Authentication and service interaction
