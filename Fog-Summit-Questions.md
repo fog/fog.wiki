@@ -141,3 +141,4 @@ Discuss the structure of fog and its ecosystem of providers:
 * Async HTTP?
 * Should we allow indifferent access to hashes?
 * [Fog::Collection violates Array contract](https://github.com/fog/fog/issues/1973)
+* Documentation - for most providers it's somewhere between non-existent and outdated. Fog is really not user-friendly as a result.
