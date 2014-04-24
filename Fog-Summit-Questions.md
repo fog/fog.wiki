@@ -129,6 +129,8 @@ Discuss the structure of fog and its ecosystem of providers:
   * Could these be broken into 3 top level modules instead? I realize we have the `Fog::services` and `Fog::providers` helpers but I would rather use plain old Ruby to introspect than rely on library-specific helpers.
 ### Other
 
+* Licensing. Review. Rules for provider modules so customers' closed source apps using `fog` aren't caught out by a GPL license through dependency chain.
+* Semantic versioning guidelines.
 * Generators for services/providers?
 * Do we need to refine the current docs?
 * How can we improve documentation/getting started/etc?
