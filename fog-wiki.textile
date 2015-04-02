@@ -1,4 +1,4 @@
-# Fog
+# fog
 
 The wiki is going to be used for development plans whilst we get organised.
 
