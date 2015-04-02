@@ -39,6 +39,7 @@ On some tickets this appears to be the solution to everything. Apologies for tha
 * Remove support for Ruby 1.8.7
 * Remove and document any existing deprecations in fog
 * Remove and document any existing deprecations in providers (where possible)
+* Remove dependency lock on nokogiri [#3099](https://github.com/fog/fog/issues/3099)
 
 ## 2.x Series
 
@@ -49,8 +50,14 @@ On some tickets this appears to be the solution to everything. Apologies for tha
 
 ##  Code
 * [fog] Loosen dependencies to minimum
-* Split "console" behaviour into cleaner classes separate from `Fog` so **FaaC** does not interfere with **FaaL*
-* [fog-core] Finalise "specs" for providers to test with 
+* Split "console" behaviour into cleaner classes separate from `Fog` so **FaaC** does not interfere with **FaaL**
+* [fog-core] Finalise "specs" for providers to test with
+  * Clearer service definitions and specs [#1252](https://github.com/fog/fog/issues/1252)
+    * Compute
+    * Storage
+    * Load Balancers
+    * DNS Services
+    * CDN
 * [fog-core] Internal provider registry - allow a `require`d provider declare services separately from fog in separate gem
 * [fog-generator] Tool to generate provider skeletons
 * MiniSpec tests to replace all low level unit tests
@@ -67,7 +74,16 @@ Objective: Really start to clean up the codebase
 * Remove provider testing from main gem, up to provider maintainers to fully test their code
 * Remove providers without maintainers from the main gem
 * All providers use new registry to load themselves
-* Remove "Mock" functionality as a core feature. If providers wish to implement it they may but no need for a duplicate code path
+* Isolate requests from underlying providers
+  * "Connection" should be fully wrapped with mocks [#1418](https://github.com/fog/fog/issues/1418)
+  * Fog.mock! proposal to allow experimenting with Excon Stubs [#2629](https://github.com/fog/fog/issues/2629)
+  * Homogenize error handling [#3190](https://github.com/fog/fog/issues/3190)
+  * Remove "Mock" functionality as a core feature. If providers wish to implement it they may but no need for a duplicate code path
+  * fog should allow a pluggable http access layer [#19](https://github.com/fog/fog-core/issues/19)
+* Provider gem layout
+  * Idiomatic gem layout
+  * Idiomatic namespacing
+  * How to organize raw request files? [#22](https://github.com/fog/fog-core/issues/22)
 
 ### 4.x Series
 
