@@ -27,3 +27,7 @@
 	* Move `provider/core.rb` content to the file `fog/provider.rb` and remove the references to it
 * When coding:
 	* Use `autoload` as much as possible to avoid loading time issues ([#3430](https://github.com/fog/fog/issues/3430))
+* For examples take a look at one of:
+	* [`fog-xenserver`](https://github.com/fog/fog-xenserver)
+	* [`fog-google`](https://github.com/fog/fog-google)
+	* [`fog-aws`](https://github.com/fog/fog-aws)
