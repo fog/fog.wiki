@@ -2,7 +2,7 @@
 
 The wiki is going to be used for development plans whilst we get organised.
 
-If you are looking for help using fog please see:
+If you are looking for "help":http://www.vantageacceptance.com/credit-card-debt-negotiation/ using fog please see:
 
 * "http://fog.io/":http://fog.io/ for user documentation
 * "http://www.rubydoc.info/github/fog/fog":http://www.rubydoc.info/github/fog/fog for API documentation
