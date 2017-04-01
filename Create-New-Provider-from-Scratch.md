@@ -1,6 +1,7 @@
 # Steps to Follow
 
 * `bundle gem fog-provider --no-mit`
+* `git remote add origin git@github.com:fog/fog-provider.git`
 * create `CONTRIBUTING.md`
 * create `CONTRIBUTORS.md`
 * create `LICENSE.md` linking to `CONTRIBUTORS.md`
