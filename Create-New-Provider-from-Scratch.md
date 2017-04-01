@@ -1,10 +1,9 @@
 # Steps to Follow
 
-* `bundle gem fog-provider`
+* `bundle gem fog-provider --no-mit`
 * create `CONTRIBUTING.md`
 * create `CONTRIBUTORS.md`
 * create `LICENSE.md` linking to `CONTRIBUTORS.md`
-* remove `LICENSE.txt`
 * create `.ruby-version`
 * create `.ruby-gemset`
 * create `.travis.yml` with support for `1.8.7`, `1.9.2`, `1.9.3`, `2.0.0`, `2.1.5`, `ree` and `jruby`
