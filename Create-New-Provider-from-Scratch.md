@@ -7,8 +7,7 @@
 * create `LICENSE.md` linking to `CONTRIBUTORS.md`
 * create `.ruby-version`
 * create `.ruby-gemset`
-* create `.travis.yml` with support for `1.8.7`, `1.9.2`, `1.9.3`, `2.0.0`, `2.1.5`, `ree` and `jruby`
-* create folder `gemfiles` with different dependencies to acomodate `1.8.7` and `1.9.2`
+* create `.travis.yml` with support for `2.0.*`, `2.1.*`, `2.2.*`, `2.3.*`, `2.4.*`, `2.5.*` and `jruby`
 * create `Rakefile` with `minitest` as the default task
 * update `fog-provider.gemspec`
 * update `README.md`
